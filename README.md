@@ -1,14 +1,14 @@
-# Joy for You
+# Joy for You · Joie pour toi · Alegría para ti
 
 > A little joy. A thoughtful gift. A moment to share.
 
-**[Open your gift ✨](https://joy-for-you.sjjthrqg4y.chatgpt.site/carte/)**
+**Choose your language** · [Français](https://is.gd/JoiePourToi) · [English](https://is.gd/JoyForYou) · [Español](https://is.gd/AlegriaParaTi)
 
-Born at Christmas, Joy for You is a free digital experience for sharing a little warmth with the people we love. Inspired by the joy, hope and comfort of Christmas, it is designed for all generations.
+Born at Christmas, Joy for You is a free digital experience for sharing warmth, hope and comfort with the people we love, across generations.
 
 - Discover 33 illustrated cards with gentle music.
-- Write a personal message and sign it by hand in golden ink.
-- Share a card or create a memory to offer someone special.
+- Write a personal message, choose a background and sign your card by hand in golden ink.
+- Send your card through WhatsApp or download it as a high-definition PNG.
 
 No account is needed to enjoy the experience.
 
