@@ -2,13 +2,15 @@
 
 > **The most precious gift may be only a few words.**
 
-A free Christmas experience inspired by the birth of Jesus Christ. A little light to offer someone, whether they are near or far.
+A free Christmas experience inspired by the birth of Jesus Christ. One simple gesture, in thirteen languages: choose a card, think of someone, and offer a little light.
 
 **No account. No advertising. No purchase. Just the joy of giving.**
 
 ## Open a gift
 
-Choose your language. Discover a card. Think of someone.
+[**Open Joy for You in your language →**](https://joie.sjjthrqg4y.chatgpt.site/)
+
+The universal link selects a supported language from your device preferences, with English as a fallback. You can also choose any of the thirteen editions yourself.
 
 | Language | Experience |
 | :--- | :--- |
@@ -16,6 +18,17 @@ Choose your language. Discover a card. Think of someone.
 | 🇬🇧 English | [**Joy for You**](https://is.gd/JoyForYou) |
 | 🇪🇸 Español | [**Alegría para ti**](https://is.gd/AlegriaParaTi) |
 | 🇧🇷 Português do Brasil | [**Alegria para você**](https://is.gd/AlegriaParaVoce) |
+| 🇮🇹 Italiano | [**Gioia per te**](https://joie.sjjthrqg4y.chatgpt.site/it/) |
+| 🇵🇱 Polski | [**Polski**](https://joie.sjjthrqg4y.chatgpt.site/pl/) |
+| 🇩🇪 Deutsch | [**Deutsch**](https://joie.sjjthrqg4y.chatgpt.site/de/) |
+| 🇮🇩 Bahasa Indonesia | [**Bahasa Indonesia**](https://joie.sjjthrqg4y.chatgpt.site/id/) |
+| 🌍 Kiswahili | [**Kiswahili**](https://joie.sjjthrqg4y.chatgpt.site/sw/) |
+| 🇵🇭 Filipino | [**Filipino**](https://joie.sjjthrqg4y.chatgpt.site/fil/) |
+| 🌍 Lingála | [**Lingála**](https://joie.sjjthrqg4y.chatgpt.site/ln/) |
+| 🇲🇬 Malagasy | [**Malagasy**](https://joie.sjjthrqg4y.chatgpt.site/mg/) |
+| 🇭🇹 Kreyòl ayisyen | [**Kreyòl ayisyen**](https://joie.sjjthrqg4y.chatgpt.site/ht/) |
+
+The four original editions remain available at their familiar addresses. Thirteen languages, thirty-three cards in each edition, one shared spirit.
 
 ## A gift with a human heart
 
@@ -29,13 +42,13 @@ The paper finish, complete illustration and personal lettering carry through fro
 
 ## Simplicity, by design
 
-The experience is designed to feel effortless across generations. Behind the quiet interface is a deliberate engineering approach: responsive layouts, readable typography, comfortable touch targets, progressive disclosure and restrained interactions.
+Designed to feel effortless across generations, the experience combines responsive layouts, readable typography, comfortable touch targets, progressive disclosure and restrained interactions. The French edition is the visual reference.
 
-The four editions share the same design and behaviour. Images are loaded progressively where appropriate, with catalogue loading limited to two concurrent image jobs under normal conditions. The release was checked against its full resource manifest, 132 public card previews and isolated browser journeys. These are practical verification results, not a claim of universal accessibility or performance certification.
+The catalogue loads images progressively. Across thirteen editions there are 429 localized cards, with biblical references checked against the French reference. The nine newer editions' 297 public card previews were verified against the approved files, preserving the Nativity photographs in their protected image areas. Isolated browser sharing journeys and the original four editions have also been checked. These are practical verification results, not a claim of universal accessibility, native-language certification or performance certification.
 
 ## A gift, with respect for everyone
 
-Joy for You is freely offered, not a commercial project. There are no audience counters or analytics trackers.
+Joy for You is freely offered, not a commercial project. There are no audience counters or analytics trackers on the experience.
 
 Personal words are encrypted before being deposited when the sender chooses to prepare a private sharing link. Links are valid for up to seven days; anyone who has the link can read or forward the card. The sender can withdraw access for future openings earlier. The public sharing preview does not reveal the personal message. Download images are prepared locally.
 
@@ -51,4 +64,4 @@ At Christmas, a word of hope, a prayer or a simple act of attention can remind s
 
 ## About this showcase
 
-This repository is the public presentation of Joy for You. It does not contain the application source, media assets or personal messages. Contact information, privacy and hosting details, and photographic, musical and typeface credits and licences are available in the four live editions.
+This repository is the public presentation of Joy for You. It does not contain the application source, media assets or personal messages. Contact information, privacy and hosting details, and photographic, musical and typeface credits and licences are available in the live editions.
