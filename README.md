@@ -13,12 +13,12 @@ A free Christmas experience inspired by the birth of Jesus Christ, created to br
 
 ## A thought for someone you love
 
-Discover 33 Christmas cards in each edition, pairing authentic Nativity photographs with delicate golden light, textured ivory paper, elegant handwriting and blessings inspired by Scripture, with their biblical references.
+Discover 33 Christmas cards in each edition, pairing authentic Nativity photographs with delicate golden light, textured ivory paper, larger, gently strengthened handwritten lettering and blessings inspired by Scripture, with their biblical references.
 
 - **Open a gift** to discover a card at random, or browse all 33 cards and their melodies.
 - **Explore the details** with a touch magnifier; short, contextual guides explain the gestures and controls.
-- **Write your own card** on a Christmas letter (the default) or a snow globe, with fine paper fibres across both backgrounds. The paper finish carries through from the editor to the received card and its high-definition PNG. Add an optional handwritten golden signature and choose a melody.
-- **Share a little joy** on WhatsApp, through your device's sharing menu or by copying a link. Save the finished card as a high-definition PNG, generated on your device.
+- **Write your own card** on a Christmas letter (the default) or a snow globe, with fine paper fibres across both backgrounds. The paper finish and complete, centered illustration carry through from the editor to the received card and its high-definition PNG. Add an optional handwritten golden signature and choose a melody.
+- **Share a little joy** on WhatsApp, through your device's sharing menu or by copying a link. Save the finished card as a high-definition PNG, generated on your device. The public sharing previews feature rounded upper corners.
 - **Share a personal message** through an encrypted link valid for up to seven days. Anyone holding that link can read and forward it; the sender can withdraw access for future openings earlier.
 
 ## A gift, with respect for everyone
