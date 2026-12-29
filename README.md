@@ -13,13 +13,21 @@ A free Christmas experience inspired by the birth of Jesus Christ, created to br
 
 ## A thought for someone you love
 
-Discover 33 Christmas cards in each language, with Nativity scenes, delicate golden light and words inspired by Scripture, accompanied by their references.
+Discover 33 Christmas cards in each edition, pairing authentic Nativity photographs with delicate golden light, textured ivory paper, elegant handwriting and blessings inspired by Scripture, with their biblical references.
 
-- **Choose a card** and share its own short link on WhatsApp or through your device’s sharing menu.
-- **Write a personal message** on a snow globe, a Nativity scene or a letter. Add a handwritten golden signature and choose a melody, if you wish.
-- **Keep a memory** as a high-definition PNG or share a personal card through an encrypted link, valid for up to seven days. Anyone holding that link can read and forward it; the sender can withdraw access for future openings earlier.
+- **Open a gift** to discover a card at random, or browse all 33 cards and their melodies.
+- **Explore the details** with a touch magnifier; short, contextual guides explain the gestures and controls.
+- **Write your own card** on a Christmas letter (the default) or a snow globe. Add an optional handwritten golden signature and choose a melody.
+- **Share a little joy** on WhatsApp, through your device's sharing menu or by copying a link. Save the finished card as a high-definition PNG, generated on your device.
+- **Share a personal message** through an encrypted link valid for up to seven days. Anyone holding that link can read and forward it; the sender can withdraw access for future openings earlier.
 
-Free, without an account, purchases or advertising. Designed for a simple, fluid experience on phones and larger screens.
+## A gift, with respect for everyone
+
+Joy for You is free, without an account, purchases or advertising. This is a gift, not a commercial project.
+
+The experience is designed to respect people's privacy, devices and attention. It does not use audience counters or analytics trackers. Personal messages are encrypted before being deposited when their sender chooses to prepare a private sharing link; that link remains transferable. Images are prepared locally for download.
+
+The design prioritises readable typography, comfortable touch targets, responsive layouts, restrained animations and accessible controls. The four editions are tested for consistent presentation, resource integrity and the personalised-card journey in isolated browser contexts. Performance and accessibility remain ongoing priorities, not claims of universal certification.
 
 ## The heart of the project
 
@@ -29,4 +37,4 @@ May these cards bring people closer, wherever they are. Take joy in bringing joy
 
 ## About this showcase
 
-This repository is a public presentation, not the application source. Private messages and media assets are not published here. The four editions provide contact information, privacy and hosting details, and complete credits and licences for photographs, music and typefaces. The sites use aggregate audience measurements; no advertising tracker is added.
+This repository is a public presentation, not the application source. Private messages, source code and media assets are not published here. The four editions provide contact information, privacy and hosting details, and credits and licences for photographs, music and typefaces.
