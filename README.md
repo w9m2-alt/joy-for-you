@@ -17,7 +17,7 @@ Discover 33 Christmas cards in each edition, pairing authentic Nativity photogra
 
 - **Open a gift** to discover a card at random, or browse all 33 cards and their melodies.
 - **Explore the details** with a touch magnifier; short, contextual guides explain the gestures and controls.
-- **Write your own card** on a Christmas letter (the default) or a snow globe. Add an optional handwritten golden signature and choose a melody.
+- **Write your own card** on a Christmas letter (the default) or a snow globe, with fine paper fibres across both backgrounds. The paper finish carries through from the editor to the received card and its high-definition PNG. Add an optional handwritten golden signature and choose a melody.
 - **Share a little joy** on WhatsApp, through your device's sharing menu or by copying a link. Save the finished card as a high-definition PNG, generated on your device.
 - **Share a personal message** through an encrypted link valid for up to seven days. Anyone holding that link can read and forward it; the sender can withdraw access for future openings earlier.
 
